@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<CoDeSysSymbolTable>
+	<SymbolHeader>
+		<Version>-1</Version>
+		<ProjectId>74262</ProjectId>
+		<WorkbenchVersion>2.3.9.55</WorkbenchVersion>
+		<CompilerVersion>2.3.9.55</CompilerVersion>
+	</SymbolHeader>
+	<SymbolTypeList>
+		<TypeSimple TypeId="0" Size="1">BOOL</TypeSimple>
+		<TypeSimple TypeId="1" Size="4">REAL</TypeSimple>
+		<TypeSimple TypeId="2" Size="0">BOOL</TypeSimple>
+	</SymbolTypeList>
+	<SymbolVarList>
+		<Var Type="1" Flags="33554500" Access="98" RefId="4" Offset="148">.rVersion</Var>
+		<Var Type="0" Flags="33554496" Access="98" RefId="4" Offset="88726">.xclickThisVar</Var>
+		<Var Type="2" Flags="33554464" Access="98" RefId="1" Offset="160">.xWaterLow</Var>
+		<Var Type="0" Flags="64" Access="98" RefId="4" Offset="146">hmi_test.xWaterLowBool</Var>
+		<Var Type="0" Flags="64" Access="98" RefId="4" Offset="147">hmi_test.xYoYoYo</Var>
+	</SymbolVarList>
+	<SymbolTaskList/>
+	<SymbolTargetSettings>
+		<MaxNumberOfPOUs>4096</MaxNumberOfPOUs>
+		<Segments>
+			<Segment Area="1" RefId="0" Address="0" Size="24576" Attributes="0"/>
+			<Segment Area="0" RefId="1" Address="0" Size="65536" Attributes="0"/>
+			<Segment Area="0" RefId="2" Address="65536" Size="65536" Attributes="0"/>
+			<Segment Area="1" RefId="3" Address="24576" Size="106484" Attributes="2"/>
+			<Segment Area="0" RefId="4" Address="131072" Size="67108864" Attributes="1"/>
+		</Segments>
+	</SymbolTargetSettings>
+</CoDeSysSymbolTable>
